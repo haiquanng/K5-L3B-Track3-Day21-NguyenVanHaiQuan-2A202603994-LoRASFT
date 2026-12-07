@@ -4,7 +4,7 @@ Tên nhóm: NguyenVanHaiQuan (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Da
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyễn Văn Hải Quân (trưởng nhóm) | 2A202603994 | Làm toàn bộ CP1–CP4 và bonus | chưa |
+| 1 | Nguyễn Văn Hải Quân (trưởng nhóm) | 2A202603994 | Làm toàn bộ CP1–CP4 và bonus | có |
 
 # Cá nhân
 
