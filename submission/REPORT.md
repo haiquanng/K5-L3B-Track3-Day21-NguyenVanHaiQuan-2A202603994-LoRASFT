@@ -3,7 +3,7 @@
 Nhóm: Nguyễn Văn Hải Quân (cá nhân) · Máy: Vast AI RTX 4090 24 GB cho train, đánh giá và export; Mac M4 (MPS) cho mask audit · Adapter: live do nhóm train
 Đường: LogiX · Model: Qwen3-0.6B
 Repo: K5-L3B-Track3-Day21-NguyenVanHaiQuan-2A202603994-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: Claude Code (Claude Opus 5.5): lập kế hoạch, chạy script, dựng bảng từ `results/`
+Link adapter / GGUF: https://huggingface.co/hquan21/lab21-qwen3-0.6b-logix-lora (adapter ở thư mục gốc, GGUF Q4_K_M ở `gguf/n21-Q4_K_M.gguf`) · Công cụ AI đã dùng: Claude Code (Claude Opus 5.5): lập kế hoạch, chạy script, dựng bảng từ `results/`
 
 ## 1 · Mask audit
 Ở mode `decision`, chỉ quyết định cuối của dòng (khối `<tool_call>…</tool_call><|im_end|>`) được tính loss: 37 / 1194 token (3.1%). System prompt, câu người dùng, các lượt gọi tool trước và mọi `<tool_response>` chỉ là context. Tool result là lời của database, không phải của model; train lên nó thì model học cách tự bịa observation. Nếu dùng mode `everything`, cả 1194 token đều mang loss.
